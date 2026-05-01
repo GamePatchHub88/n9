@@ -1,0 +1,185 @@
+/* ===== RESET ===== */
+:root {
+  --color-primary: #0080ff;
+  --color-primary-dark: #0065cc;
+  --color-accent: #fa5757;
+  --color-muted: #9194a1;
+  --color-dark: #252646;
+  --color-off-white: #f7f7f7;
+  --color-white: #fff;
+  --color-border: #e0e0ee;
+  --pad: 2rem; 
+  --radius-sm: 1rem;
+  --radius-md: 2rem;
+  --radius-lg: 4rem;
+  --desktop-width: 900px;
+  --transition: 0.25s ease;
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Cairo", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  display: inline-block;
+}
+
+button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+
+
+html {
+  font-size: 62.5%;
+  scroll-behavior: smooth;
+  scroll-padding-top: 4rem;
+}
+
+body {
+  font-size: 1.6rem;
+  background-color: hsl(30, 54%, 90%);
+  margin: 0;
+  min-height: 100vh; /* يسمح للصفحة بالتمدد */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* الحل السحري: */
+  padding-top: 5rem;    /* مسافة فوق الكنتينر */
+  padding-bottom: 5rem; /* مسافة تحت الكنتينر لضمان ظهور الخلفية */
+}
+
+.container {
+  max-width: 1440px;
+  width: 40%;
+  background-color: white;
+  border-radius: 2.5rem; /* الحواف في الصورة دائرية أكثر */
+  padding: 4rem;
+  /* أزلنا الـ margin هنا لأننا استخدمنا padding في الـ body */
+}
+img{
+  width: 100%;
+  border-radius: 1rem;
+
+}
+.title{
+  font-family:cursive ;
+  font-size: 3rem;
+  margin-top: 1rem;
+  font-weight: 900;
+  color: hsl(24, 5%, 18%);
+}
+
+.description{
+  color: hsl(24, 5%, 18%);
+  font-size: 1.2rem;
+  margin-top: 1rem;
+  font-weight: 550;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.pre{
+  background-color: hsl(330, 100%, 98%) ;
+  color: hsl(332, 51%, 32%);
+  font-size: 1.3rem;
+  padding: 2rem;
+  margin-top: 2rem;
+  border-radius: 2rem;
+}
+.prep-time-list li::marker{
+  color: hsl(332, 51%, 32%);
+}
+.prep-item{
+  color: hsl(24, 5%, 18%);
+  font-size: 1rem;
+  margin-top: 1rem;
+  margin-left: 3rem;
+}
+.section-title{
+  color: hsl(14, 45%, 36%);
+  font-family: 'Times New Roman', Times, serif;
+  margin-top: 2rem;
+}
+.ingredient-item{
+  color: hsl(24, 5%, 18%);
+  margin-left: 3rem;
+  margin-top: 1rem;
+  font-size: 1.2rem;
+  font-weight: 550;
+}
+.ingredients-list li::marker {
+    color: hsl(14, 45%, 36%);
+}
+.instruction-item::marker{
+  color: hsl(14, 45%, 36%);
+}
+.instruction-item{
+  color: hsl(24, 5%, 18%);
+  margin-left: 3rem;
+  margin-top: 1rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+.nutrition-table {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin-top: 1rem;
+}
+
+.table-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.75rem 2rem; /* مساحة داخلية للصف */
+  border-bottom: 1px solid hsl(30, 18%, 87%); /* خط فاصل خفيف */
+}
+
+/* لإزالة الخط الفاصل من آخر صف */
+.table-row:last-child {
+  border-bottom: none;
+}
+
+.table-label {
+  font-size: 1.5rem;
+  font-weight: 550; /* وزن خفيف للعنوان */
+  color: hsl(30, 10%, 34%); /* لون رمادي غامق */
+  margin: 0;
+}
+
+.table-value {
+  font-size: 1rem;
+  font-weight: 700; /* وزن عريض للقيمة */
+  color: hsl(14, 45%, 36%); /* اللون البني المحمر الخاص بك */
+  margin: 0;
+  flex: 1; /* لجعل القيمة تأخذ مساحة محددة وتنسق لليمين */
+  text-align: left;
+  padding-left: 20%; /* لإزاحة القيم بعيداً عن العناوين كما في الصورة */
+}
+.nutrition-description{
+  color: hsl(24, 5%, 18%);
+  font-size: 1rem;
+  font-weight: 550;
+  margin-top: 1rem;
+}
+
+
+@media (max-width:768px) {
+  .container{
+    width: 100%;
+    margin: 0;
+  }
+  body{
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+}
